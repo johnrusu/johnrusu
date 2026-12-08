@@ -29,9 +29,6 @@ Outside client work, I build open-source tools like [Folio](https://github.com/j
 | 📰 **PeZiare.ro**                            | Catalog and reader for Romanian and English newspapers                                                           | [Live](https://peziare.ro) · [Code](https://github.com/johnrusu/peziare.ro)                                           |
 | ✉️ **Mailroom**                              | Express + Nodemailer service for sending HTML emails, with health checks and concurrency controls                | [Live](https://mailroom.rusu-ionut.ro/) · [Code](https://github.com/johnrusu/mailroom)                                |
 | 📝 **Folio**                                 | Notes app: create, edit, reorder and highlight notes                                                             | [Live](https://johnrusu.github.io/folio/) · [Code](https://github.com/johnrusu/folio)                                 |
-| 🔗 **Vue URL Shortener**                     | Full-stack URL shortener built with Vue 3 and Firebase Functions                                                 | [Live](https://johnrusu.github.io/vue-url-link-shortner) · [Code](https://github.com/johnrusu/vue-url-link-shortner) |
-| 🏙️ **BestCities.ro**                         | Quality-of-life comparison for Romanian cities                                                                   | [Live](https://www.bestcities.ro/)                                                                                    |
-| 👨‍🍳 **Cercle des Chefs de Cuisine Lucerne** | Presentation site with a custom CodeIgniter CMS and admin dashboard (Switzerland)                                | [Live](http://cccl.ch/)                                                                                               |
 
 👉 **Full portfolio:** [rusu-ionut.ro](https://rusu-ionut.ro)
 
