@@ -18,7 +18,7 @@ My day-to-day work:
 - Integrating **Stripe Checkout, Express Checkout and Stripe Apps** into Adobe projects
 - Shipping clean, typed frontends in **Vue.js** and **React**, backed by **Node.js / Express** APIs
 
-Outside client work, I build open-source tools like [Folio](https://github.com/johnrusu/folio) and write about web development on [CoderLegion](https://coderlegion.com/user/Ionu%C8%9B+RUSU?ref=4557&utm_source=codercard&utm_medium=embed).
+Outside client work, I'm always building something new. Right now I'm working on [Recipe-Finder.org](https://recipe-finder.org) and the next version of my portfolio, [rusu-ionut.ro](https://rusu-ionut.ro). I love turning ideas into new projects, experimenting with new tools and testing everything end to end until it feels right. I also build open-source tools like [Folio](https://github.com/johnrusu/folio) and write about web development on [CoderLegion](https://coderlegion.com/user/Ionu%C8%9B+RUSU?ref=4557&utm_source=codercard&utm_medium=embed) and [DEV.to](https://dev.to/sir-john).
 
 ## 🚀 Top projects
 
