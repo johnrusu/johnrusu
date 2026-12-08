@@ -86,6 +86,8 @@ Outside client work, I build open-source tools like [Folio](https://github.com/j
 
 ## 🏆 Community
 
+[![DEV](https://img.shields.io/badge/DEV.to-sir--john-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white)](https://dev.to/sir-john)
+
 <a href="https://coderlegion.com/user/Ionu%C8%9B+RUSU?ref=4557&utm_source=codercard&utm_medium=embed"><img src="https://coderlegion.com/codercard/Ionu%C8%9B+RUSU.svg" alt="CoderCard for @Ionuț RUSU" width="560"></a>
 
 ## 📫 Get in touch
