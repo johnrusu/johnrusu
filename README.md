@@ -2,25 +2,26 @@
 
 # Hi, I'm Ionuț RUSU 👋
 
-**Fullstack Developer** · Romania 🇷🇴 · Vue.js · React.js · Node.js
+**Fullstack Developer Consultant** at **Stripe** & **Adobe** · Romania 🇷🇴
 
 [![Website](https://img.shields.io/badge/rusu--ionut.ro-0A0F1F?style=for-the-badge&logo=googlechrome&logoColor=white)](https://rusu-ionut.ro)
-[![CoderLegion](https://img.shields.io/badge/CoderLegion-7C3AED?style=for-the-badge&logo=dev.to&logoColor=white)](https://coderlegion.com/user/Ionu%C8%9B+RUSU?ref=4557&utm_source=codercard&utm_medium=embed)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ionut-rusu-1035b112/)
 
 </div>
 
 ---
 
-## 👨‍💻 About me
+## 💼 What I do
 
-I build fast, clean web applications end to end, from Vue/React frontends to Node.js/Express APIs and the payment flows that connect them. I care about good UX, typed code and shipping small tools that solve real problems.
+I'm a **Fullstack Developer Consultant** working with **Stripe** and **Adobe**. I build commerce experiences on **Adobe Edge Delivery Services (EDS)** with **Stripe** payments built in, from the storefront UI down to the Node.js services behind it.
 
-## 🔭 What I'm working on now
+My day-to-day work:
 
-- 💳 **Stripe integrations for Adobe Edge Delivery Services (EDS) storefronts**: checkout flows, Express Checkout and storefronts built with the Stripe App Builder
-- 👀 **Stripe Observer**: tooling for watching and reacting to Stripe activity
-- 📝 **[Folio](https://github.com/johnrusu/folio)**: an open-source notes workspace with Markdown split view, highlighting and file uploads
-- ✍️ Writing articles on [CoderLegion](https://coderlegion.com/user/Ionu%C8%9B+RUSU?ref=4557&utm_source=codercard&utm_medium=embed) about Vue, web dev and the projects I ship
+- Building fast, production-ready **EDS storefronts** with Stripe payments
+- Integrating **Stripe Checkout, Express Checkout and Stripe Apps** into Adobe projects
+- Shipping clean, typed frontends in **Vue.js** and **React**, backed by **Node.js / Express** APIs
+
+Outside client work, I build open-source tools like [Folio](https://github.com/johnrusu/folio) and write about web development on [CoderLegion](https://coderlegion.com/user/Ionu%C8%9B+RUSU?ref=4557&utm_source=codercard&utm_medium=embed).
 
 ## 🚀 Featured projects
 
@@ -67,4 +68,5 @@ I build fast, clean web applications end to end, from Vue/React frontends to Nod
 
 ## 📫 Get in touch
 
-🌐 [rusu-ionut.ro](https://rusu-ionut.ro): portfolio, projects and contact
+🌐 [rusu-ionut.ro](https://rusu-ionut.ro): portfolio, projects and contact<br>
+💼 [LinkedIn](https://www.linkedin.com/in/ionut-rusu-1035b112/)
