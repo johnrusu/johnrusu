@@ -4,6 +4,8 @@
 
 🌐 Portfolio: [rusu-ionut.ro](https://rusu-ionut.ro)
 
+[![CoderCard for @Ionuț RUSU](https://coderlegion.com/codercard/Ionu%C8%9B+RUSU.svg)](https://coderlegion.com/user/Ionu%C8%9B+RUSU?ref=4557&utm_source=codercard&utm_medium=embed)
+
 ## 🛠️ Tech Stack
 
 ![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
