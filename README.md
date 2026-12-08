@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Ionuț RUSU 👋
 
-<!--
-**johnrusu/johnrusu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Fullstack Developer** based in Romania, specialized in **Vue.js**, **React.js** and **Node.js**.
 
-Here are some ideas to get you started:
+🌐 Portfolio: [rusu-ionut.ro](https://rusu-ionut.ro)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack
+
+![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+## 📫 Get in touch
+
+Visit [rusu-ionut.ro](https://rusu-ionut.ro) to see my work and get in touch.
