@@ -5,11 +5,8 @@
 **Fullstack Developer Consultant** at **Stripe** & **Adobe** · Romania 🇷🇴
 
 [![Website](https://img.shields.io/badge/rusu--ionut.ro-0A0F1F?style=for-the-badge&logo=googlechrome&logoColor=white)](https://rusu-ionut.ro)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ionut-rusu-1035b112/)
 
 </div>
-
----
 
 ## 💼 What I do
 
@@ -25,15 +22,15 @@ Outside client work, I build open-source tools like [Folio](https://github.com/j
 
 ## 🚀 Featured projects
 
-| Project | Description | Stack |
-| --- | --- | --- |
-| [**folio**](https://github.com/johnrusu/folio) | Feature-rich notes app: organize, highlight and manage notes | React · Redux · MUI · Tailwind · TS |
-| [**adobe-eds-store**](https://github.com/johnrusu/adobe-eds-store) | Adobe EDS storefront powered by the Stripe App Builder | Adobe EDS · Stripe · JS |
-| [**stripe-eds-express-checkout**](https://github.com/johnrusu/stripe-eds-express-checkout) | Stripe Express Checkout for EDS storefronts | Stripe · JS |
-| [**vue-url-link-shortner**](https://github.com/johnrusu/vue-url-link-shortner) | Full-stack URL shortener: create, manage and track links | Vue 3 · TS · Firebase Functions |
-| [**vue-qr-code-network-generator**](https://github.com/johnrusu/vue-qr-code-network-generator) | QR code generator for network credentials | Vue 3 · TS · Pinia · Tailwind · Playwright |
-| [**easy-tools**](https://github.com/johnrusu/easy-tools) | A collection of practical web tools | Vue · React |
-| [**vue-currency-converter**](https://github.com/johnrusu/vue-currency-converter) | Currency converter with real-time exchange rates | Vue 3 · TS |
+| Project                                                                                        | Description                                                  | Stack                                      |
+| ---------------------------------------------------------------------------------------------- | ------------------------------------------------------------ | ------------------------------------------ |
+| [**folio**](https://github.com/johnrusu/folio)                                                 | Feature-rich notes app: organize, highlight and manage notes | React · Redux · MUI · Tailwind · TS        |
+| [**adobe-eds-store**](https://github.com/johnrusu/adobe-eds-store)                             | Adobe EDS storefront powered by the Stripe App Builder       | Adobe EDS · Stripe · JS                    |
+| [**stripe-eds-express-checkout**](https://github.com/johnrusu/stripe-eds-express-checkout)     | Stripe Express Checkout for EDS storefronts                  | Stripe · JS                                |
+| [**vue-url-link-shortner**](https://github.com/johnrusu/vue-url-link-shortner)                 | Full-stack URL shortener: create, manage and track links     | Vue 3 · TS · Firebase Functions            |
+| [**vue-qr-code-network-generator**](https://github.com/johnrusu/vue-qr-code-network-generator) | QR code generator for network credentials                    | Vue 3 · TS · Pinia · Tailwind · Playwright |
+| [**easy-tools**](https://github.com/johnrusu/easy-tools)                                       | A collection of practical web tools                          | Vue · React                                |
+| [**vue-currency-converter**](https://github.com/johnrusu/vue-currency-converter)               | Currency converter with real-time exchange rates             | Vue 3 · TS                                 |
 
 ## 🛠️ Tech stack
 
