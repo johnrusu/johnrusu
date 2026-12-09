@@ -10,7 +10,7 @@
 
 ## 💼 What I do
 
-I'm a **Fullstack Developer Consultant** working with **Stripe** and **Adobe**. I build commerce experiences on **Adobe Edge Delivery Services (EDS)** and **Adobe Commerce** with **Stripe** payments built in, from the storefront UI down to the Node.js services behind it.
+I'm a **Fullstack Developer** at **Endava**, working as a development consultant on projects for **Stripe** and **Adobe**. I build commerce experiences on **Adobe Edge Delivery Services (EDS)** and **Adobe Commerce** with **Stripe** payments built in, from the storefront UI down to the Node.js services behind it.
 
 My day-to-day work:
 
@@ -18,13 +18,14 @@ My day-to-day work:
 - Integrating **Stripe Checkout, Express Checkout and Stripe Apps** into Adobe projects
 - Shipping clean, typed frontends in **Vue.js** and **React**, backed by **Node.js / Express** APIs
 
-Outside client work, I'm always building something new. Right now I'm working on [Recipe-Finder.org](https://recipe-finder.org) and the next version of my portfolio, [rusu-ionut.ro](https://rusu-ionut.ro). I love turning ideas into new projects, experimenting with new tools and testing everything end to end until it feels right. I also build open-source tools like [Folio](https://github.com/johnrusu/folio) and write about web development on [CoderLegion](https://coderlegion.com/user/Ionu%C8%9B+RUSU?ref=4557&utm_source=codercard&utm_medium=embed) and [DEV.to](https://dev.to/sir-john).
+Outside client work, I'm always building something new. Right now I'm working on [Recipe-Finder.org](https://recipe-finder.org) and the next version of my portfolio, [rusu-ionut.ro](https://rusu-ionut.ro). I love turning ideas into new projects, experimenting with new tools and testing everything end to end until it feels right.
 
 ## 🚀 Top projects
 
 | Project                  | What it is                                                                                              | Links                                                                                  |
 | ------------------------ | ------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- |
 | 🍳 **Recipe-Finder.org** | Find recipes from the ingredients you have, with filters for cuisine, diet, difficulty and cooking time | [Live](https://recipe-finder.org)                                                      |
+| 💼 **rusu-ionut.ro**     | My personal portfolio: projects, experience and contact                                                 | [Live](https://rusu-ionut.ro)                                                          |
 | 📰 **PeZiare.ro**        | Catalog and reader for Romanian and English newspapers                                                  | [Live](https://peziare.ro) · [Code](https://github.com/johnrusu/peziare.ro)            |
 | ✉️ **Mailroom**          | Express + Nodemailer service for sending HTML emails, with health checks and concurrency controls       | [Live](https://mailroom.rusu-ionut.ro/) · [Code](https://github.com/johnrusu/mailroom) |
 | 📝 **Folio**             | Notes app: create, edit, reorder and highlight notes                                                    | [Live](https://johnrusu.github.io/folio/) · [Code](https://github.com/johnrusu/folio)  |
