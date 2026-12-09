@@ -22,13 +22,12 @@ Outside client work, I'm always building something new. Right now I'm working on
 
 ## 🚀 Top projects
 
-| Project                                      | What it is                                                                                                       | Links                                                                                                                 |
-| -------------------------------------------- | ---------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------- |
-| 🍳 **Recipe-Finder.org**                     | Find recipes from the ingredients you have, with filters for cuisine, diet, difficulty and cooking time          | [Live](https://recipe-finder.org)                                                                                     |
-| 💳 **Stripe Express Checkout Storefront**    | Adobe Commerce storefront for Stripe Express Checkout with Confirmation Tokens, GraphQL and App Builder actions  | [Code](https://github.com/johnrusu/stripe-eds-express-checkout)                                                       |
-| 📰 **PeZiare.ro**                            | Catalog and reader for Romanian and English newspapers                                                           | [Live](https://peziare.ro) · [Code](https://github.com/johnrusu/peziare.ro)                                           |
-| ✉️ **Mailroom**                              | Express + Nodemailer service for sending HTML emails, with health checks and concurrency controls                | [Live](https://mailroom.rusu-ionut.ro/) · [Code](https://github.com/johnrusu/mailroom)                                |
-| 📝 **Folio**                                 | Notes app: create, edit, reorder and highlight notes                                                             | [Live](https://johnrusu.github.io/folio/) · [Code](https://github.com/johnrusu/folio)                                 |
+| Project                  | What it is                                                                                              | Links                                                                                  |
+| ------------------------ | ------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- |
+| 🍳 **Recipe-Finder.org** | Find recipes from the ingredients you have, with filters for cuisine, diet, difficulty and cooking time | [Live](https://recipe-finder.org)                                                      |
+| 📰 **PeZiare.ro**        | Catalog and reader for Romanian and English newspapers                                                  | [Live](https://peziare.ro) · [Code](https://github.com/johnrusu/peziare.ro)            |
+| ✉️ **Mailroom**          | Express + Nodemailer service for sending HTML emails, with health checks and concurrency controls       | [Live](https://mailroom.rusu-ionut.ro/) · [Code](https://github.com/johnrusu/mailroom) |
+| 📝 **Folio**             | Notes app: create, edit, reorder and highlight notes                                                    | [Live](https://johnrusu.github.io/folio/) · [Code](https://github.com/johnrusu/folio)  |
 
 👉 **Full portfolio:** [rusu-ionut.ro](https://rusu-ionut.ro)
 
@@ -80,7 +79,7 @@ Outside client work, I'm always building something new. Right now I'm working on
 ![Adobe App Builder](https://img.shields.io/badge/Adobe_App_Builder-EB1000?style=flat-square&logo=adobe&logoColor=white)
 
 **Testing & tooling**<br>
-![Playwright](https://img.shields.io/badge/Playwright_(E2E)-2EAD33?style=flat-square&logo=playwright&logoColor=white)
+![Playwright](<https://img.shields.io/badge/Playwright_(E2E)-2EAD33?style=flat-square&logo=playwright&logoColor=white>)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
