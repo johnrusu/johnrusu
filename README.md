@@ -28,7 +28,7 @@ Outside client work, I'm always building something new. Right now I'm working on
 | 💼 **rusu-ionut.ro**     | My personal portfolio: projects, experience and contact                                                 | [Live](https://rusu-ionut.ro)                                                          |
 | 📰 **PeZiare.ro**        | Catalog and reader for Romanian and English newspapers                                                  | [Live](https://peziare.ro) · [Code](https://github.com/johnrusu/peziare.ro)            |
 | ✉️ **Mailroom**          | Express + Nodemailer service for sending HTML emails, with health checks and concurrency controls       | [Live](https://mailroom.rusu-ionut.ro/) · [Code](https://github.com/johnrusu/mailroom) |
-| 📝 **Folio**             | Notes app: create, edit, reorder and highlight notes                                                    | [Live](https://johnrusu.github.io/folio/) · [Code](https://github.com/johnrusu/folio)  |
+| 📝 **Folio**             | Notes app: drag-and-drop, search, highlighting, dark mode, saved locally                                | [Live](https://memolog.net/) · [Code](https://github.com/johnrusu/folio)               |
 
 👉 **Full portfolio:** [rusu-ionut.ro](https://rusu-ionut.ro)
 
