@@ -27,8 +27,8 @@ Outside client work, I'm always building something new. Right now I'm working on
 | 🍳 **Recipe-Finder.org** | Find recipes from the ingredients you have, with filters for cuisine, diet, difficulty and cooking time | [Live](https://recipe-finder.org)                                                      |
 | 💼 **rusu-ionut.ro**     | My personal portfolio: projects, experience and contact                                                 | [Live](https://rusu-ionut.ro)                                                          |
 | 📰 **PeZiare.ro**        | Catalog and reader for Romanian and English newspapers                                                  | [Live](https://peziare.ro) · [Code](https://github.com/johnrusu/peziare.ro)            |
-| ✉️ **Mailroom**          | Express + Nodemailer service for sending HTML emails, with health checks and concurrency controls       | [Live](https://mailroom.rusu-ionut.ro/) · [Code](https://github.com/johnrusu/mailroom) |
-| 📝 **Memolog**           | Notes app: drag-and-drop, search, highlighting, dark mode, saved locally                                | [Live](https://memolog.net/) · [Code](https://github.com/johnrusu/memolog)             |
+| ✉️ **Mailroom**          | Express + Nodemailer service for sending HTML emails, with health checks and concurrency controls       | [Live](https://mailroom.rusu-ionut.ro/)                                                |
+| 📝 **Memolog**           | Notes app: drag-and-drop, search, highlighting, dark mode, saved locally                                | [Live](https://memolog.net/)                                                           |
 
 👉 **Full portfolio:** [rusu-ionut.ro](https://rusu-ionut.ro)
 
